@@ -3,6 +3,11 @@
   "version": "0.3.0",
   "description": "Evidence-backed memory for Claude Code: flags memories whose cited code changed or is gone, and pushes back on certainty claims without evidence.",
   "author": { "name": "Keller AI" },
+  "homepage": "https://github.com/KellerAI/freshlint",
+  "repository": "https://github.com/KellerAI/freshlint",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kellerai.io/privacy",
+  "supportUrl": "https://kellerai.io/contact",
   "license": "Apache-2.0",
   "keywords": ["memory", "agent-memory", "claude-code", "evidence", "freshness"]
 }
