@@ -832,5 +832,13 @@ about it and will correct this section.
   [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [NAMING.md](NAMING.md)
 
 freshlint grew out of the memory practice at Keller AI, where agents and people share a
-markdown memory and the lint runs on every commit. It is licensed under the Apache
-License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+markdown memory and the lint runs on every commit.
+
+## Privacy, Support, and License
+
+In compliance with Anthropic Software Directory Policy Section 1.E, the freshlint Claude Code
+plugin runs locally, makes zero network requests, and never collects extraneous conversation data.
+
+[Support](https://kellerai.io/contact) · [Privacy Policy](https://kellerai.io/privacy)
+
+freshlint is licensed under the [Apache License 2.0](LICENSE). See also [NOTICE](NOTICE).
